@@ -1,13 +1,12 @@
 body{
     display: flex;
-    flex-direction: column;
     justify-content: center;
     align-items: center;
     height: 100vh;
 }
 
 .box{
-    background-color:coral;    
+    background-color:burlywood;    
     width: 200px;
     padding: 20px;
     display: flex;
