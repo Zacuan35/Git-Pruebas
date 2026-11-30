@@ -6,7 +6,7 @@ body{
 }
 
 .box{
-    background-color:burlywood;    
+    background-color:yellow;    
     width: 200px;
     padding: 20px;
     display: flex;
